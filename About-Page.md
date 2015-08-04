@@ -2,24 +2,24 @@ NeedNow is a collaboration between Code for Boston and the Planning and Developm
 
 NeedNow team:
 
-Gile Beye
-Sam Chin
-Jessica Cole
-Sam Daitzman
-Natasha Demarco
-Kent Johnson
-David Lago
-David Lee
-Josh Levin
-Marina Levy
-Joe Rogers
-Anna Thomas
-Jing Wei
-Cynthia [Lastname?]
-[am I leaving anyone off?]
-
-Contractor:
-
+Gile Beye  
+Sam Chin  
+Jessica Cole  
+Sam Daitzman  
+Natasha Demarco  
+Kent Johnson  
+David Lago  
+David Lee  
+Josh Levin  
+Marina Levy  
+Joe Rogers  
+Anna Thomas  
+Jing Wei  
+Cynthia [Lastname?]  
+[am I leaving anyone off?]  
+  
+Contractor:  
+  
 VendorName
 
 
