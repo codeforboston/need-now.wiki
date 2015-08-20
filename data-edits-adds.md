@@ -1,0 +1,1 @@
+_Notes as I update some of the info in the PDF in response to recent provider input, to be applied to the NeedNow results spreadsheet as appropriate. These are shortform notes just to remind myself, but if someone wants more details feel free to ask._
